@@ -1,0 +1,18 @@
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Found the following certs:
+  Certificate Name: e-mall.shop
+    Serial Number: 526539ae882409f6af46696819b20dc7031
+    Key Type: ECDSA
+    Domains: e-mall.shop www.e-mall.shop
+    Expiry Date: 2026-07-25 20:53:59+00:00 (VALID: 84 days)
+    Certificate Path: /etc/letsencrypt/live/e-mall.shop/fullchain.pem
+    Private Key Path: /etc/letsencrypt/live/e-mall.shop/privkey.pem
+  Certificate Name: hiimage.online
+    Serial Number: 628b08a8bfe5aa9555c57f7c3f16bcc4fd9
+    Key Type: ECDSA
+    Domains: hiimage.online www.hiimage.online
+    Expiry Date: 2026-06-30 21:37:08+00:00 (VALID: 59 days)
+    Certificate Path: /etc/letsencrypt/live/hiimage.online/fullchain.pem
+    Private Key Path: /etc/letsencrypt/live/hiimage.online/privkey.pem
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -

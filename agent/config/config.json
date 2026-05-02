@@ -1,0 +1,7 @@
+{
+  "deepseek_api_key": "",
+  "working_directory": "$HOME/.openclaw/workspace",
+  "permission_mode": "default",
+  "max_context_tokens": 120000,
+  "compression_threshold": 0.8
+}
